@@ -1,0 +1,12 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "vacuum-d38-tpu",
+  "author": "TimTini",
+  "description": {
+    "": "Native smooth TPU95A D38 cuff with hollow insert, tapered skirt, continuous lips, raised end seat, and fit coupon"
+  },
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac"
+}

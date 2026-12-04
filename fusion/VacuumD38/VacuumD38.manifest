@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "vacuum-d38",
+  "author": "TimTini",
+  "description": {
+    "": "Parametric D38 vacuum machine adapter and crevice nozzle"
+  },
+  "version": "0.1.0",
+  "supportedOS": "windows|mac",
+  "runOnStartup": false,
+  "editEnabled": true
+}
